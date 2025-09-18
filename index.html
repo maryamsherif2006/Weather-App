@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <section id="home">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 d-flex justify-content-center mt-5">
+                    <input class="form-control w-75 text-white rounded-5" id="search" type="search" name="city"
+                        placeholder="search for any city..">
+                </div>
+            </div>
+        </div>
+
+
+        <div class="container">
+            <div class="row d-flex justify-content-center">
+                <div class="col-md-12 weather-box-lg text-center p-3">
+                    <span id="name"></span>
+                    <h2 id="location"></h2>
+                    <p id="date0"></p>
+                    <h1 id="temperature" class=""></h1>
+                    <img src="" id="conditionIcon0" style="width: 100px;" alt="weather icon">
+                    <p id="conditionText0" class=""></p>
+                    <span class="forecast p-1" id="forecast"></span>
+                    <div class="row d-flex justify-content-evenly p-1">
+                        <div class="col-md-4 icons">
+                            <img class="d-inline" src="rain.png" alt="rain icon">
+                            <p class="d-inline" id="rain"></p>
+                        </div>
+                        <div class="col-md-4 icons">
+                            <img class="d-inline" src="wind.png" alt="wind icon">
+                            <p class="d-inline" id="wind"></p>
+                        </div>
+                        <div class="col-md-4 icons">
+                            <img class="d-inline" src="dir.png" alt="wind direction icon">
+                            <p class="d-inline" id="windDir"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row d-flex justify-content-around">
+                <div class="col-md-4 text-center weather-box-sm">
+                    <p id="date1" class="m-1"></p>
+                    <img id="conditionIcon1" src="" alt="weather icon">
+                    <br>
+                    <p id="max1" class="d-inline"></p>
+                    <p id="min1" class="d-inline"></p>
+                    <p id="conditionText1"></p>
+                </div>
+                <div class="col-md-4 text-center weather-box-sm">
+                    <p id="date2" class="m-1"></p>
+                    <img id="conditionIcon2" src="" alt="weather icon">
+                    <br>
+                    <p id="max2" class="d-inline"></p>
+                    <p id="min2" class="d-inline"></p>
+                    <p id="conditionText2"></p>
+                </div>
+                <div class="col-md-4 text-center weather-box-sm">
+                    <p id="date3" class="m-1"></p>
+                    <img id="conditionIcon3" src="" alt="weather icon">
+                    <br>
+                    <p id="max3" class="d-inline"></p>
+                    <p id="min3" class="d-inline"></p>
+                    <p id="conditionText3"></p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
